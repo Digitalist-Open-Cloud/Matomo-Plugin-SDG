@@ -1,0 +1,50 @@
+publiccodeYmlVersion: "0"
+
+name: "Single Digital Gateway (SDG)"
+url: "https://github.com/Digitalist-Open-Cloud/Matomo-Plugin-SDG"
+platforms:
+  - web
+categories:
+  - data-analytics
+  - regulations-and-directives
+developmentStatus: stable
+softwareType: addon
+
+organisation:
+  uri: "https://digitalist.cloud"
+  name: Digitalist Open Cloud
+
+description:
+  en:
+    shortDescription: "Sends the statistics of a website from Matomo to the Single Digital Gateway of the Your Europe portal."
+    longDescription: |
+      Public bodies in the EU whose pages are part of the Single Digital Gateway have to
+      report statistics about the use of those pages to the Your Europe portal. This plugin
+      for Matomo collects the statistics for the pages you choose and sends them with the API
+      key of the website. It can also send to the acceptance environment for testing.
+    features:
+      - "Reports page statistics to Your Europe"
+      - "An API key and a list of pages per website"
+      - "Sent by the scheduled tasks of Matomo"
+      - "An acceptance environment for testing"
+      - "Console commands to set it up and to send"
+
+legal:
+  license: GPL-3.0-or-later
+
+maintenance:
+  type: internal
+  contacts:
+    - name: Digitalist Open Cloud
+      email: cloud@digitalist.com
+
+localisation:
+  localisationReady: true
+  availableLanguages:
+    - da
+    - de
+    - en
+    - es
+    - fr
+    - it
+    - sv
